@@ -1,0 +1,19 @@
+{
+  "state": {
+    "source_interview": {
+      "id": 902,
+      "tenant_id": 12,
+      "project_id": 88,
+      "interview_type": "chat_sales",
+      "status": "in_progress",
+      "user_email": "owner@acme.com",
+      "questions": [
+        {"sequence": 1, "text": "Anything else?", "qtype": "open_text", "answer": {"text": "Nope", "choice_values": null, "skipped": false}}
+      ]
+    },
+    "target_tenant_id": 12,
+    "target_project_id": 88,
+    "target_user_id": 305,
+    "existing_promotion_interview_id": null
+  }
+}

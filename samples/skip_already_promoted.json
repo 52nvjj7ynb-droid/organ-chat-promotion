@@ -1,0 +1,17 @@
+{
+  "state": {
+    "source_interview": {
+      "id": 901,
+      "tenant_id": 6,
+      "project_id": 41,
+      "interview_type": "chat_sales",
+      "status": "completed",
+      "user_email": "survey@gliderol.internal",
+      "questions": []
+    },
+    "target_tenant_id": 12,
+    "target_project_id": 88,
+    "target_user_id": 305,
+    "existing_promotion_interview_id": 1234
+  }
+}

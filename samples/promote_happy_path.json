@@ -1,0 +1,48 @@
+{
+  "state": {
+    "source_interview": {
+      "id": 901,
+      "tenant_id": 6,
+      "project_id": 41,
+      "interview_type": "chat_sales",
+      "status": "completed",
+      "job_role": "Operations Manager",
+      "business_function": "logistics",
+      "opening_idea": "We want fewer manual spreadsheets.",
+      "closing_idea": "A single source of truth for orders.",
+      "summary": "Prospect runs a 30-person warehouse on Visualsoft + spreadsheets.",
+      "started_at": "2026-06-10T14:00:00Z",
+      "completed_at": "2026-06-10T14:25:00Z",
+      "user_email": "survey@gliderol.internal",
+      "questions": [
+        {
+          "sequence": 1,
+          "text": "What systems do you run today?",
+          "theme": "systems",
+          "meta": null,
+          "qtype": "open_text",
+          "options": null,
+          "allow_other": false,
+          "answer": {"text": "Visualsoft for the storefront, Sage for accounts. Reach me at ops@gliderol.com", "choice_values": null, "skipped": false}
+        },
+        {
+          "sequence": 2,
+          "text": "How many orders per day?",
+          "theme": "volume",
+          "meta": null,
+          "qtype": "scale_1_5",
+          "options": null,
+          "allow_other": false,
+          "answer": {"text": "", "choice_values": ["4"], "skipped": false}
+        }
+      ]
+    },
+    "target_tenant_id": 12,
+    "target_project_id": 88,
+    "target_user_id": 305,
+    "existing_promotion_interview_id": null
+  },
+  "context": {
+    "promoted_at": "2026-06-11T09:00:00Z"
+  }
+}
