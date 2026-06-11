@@ -1,0 +1,18 @@
+{
+  "inputs": [
+    {"name": "source_interview", "type": "object", "required": true},
+    {"name": "target_tenant_id", "type": "integer", "required": true},
+    {"name": "target_project_id", "type": "integer", "required": false},
+    {"name": "target_user_id", "type": "integer", "required": false},
+    {"name": "existing_promotion_interview_id", "type": "integer", "required": false}
+  ],
+  "outputs": [
+    {"name": "action", "type": "string"},
+    {"name": "error", "type": "string"},
+    {"name": "new_interview", "type": "object"},
+    {"name": "questions_to_copy", "type": "array"},
+    {"name": "provenance", "type": "object"},
+    {"name": "prospect_email", "type": "string"},
+    {"name": "questions_planned", "type": "integer"}
+  ]
+}
